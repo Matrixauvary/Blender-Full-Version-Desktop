@@ -6,18 +6,17 @@ Blender — Windows setup and configuration · Premium workspace · Zero nag dia
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Blender** for Windows.
+> **This is the download page.** Use the link below to get **Blender** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[qakuuuvvibm.moltora.com](https://qakuuuvvibm.moltora.com/)** |
-| **Full URL** | `https://qakuuuvvibm.moltora.com/` |
+| **Direct link** | **[Install](https://zlblaydojsn.korvanta.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[qakuuuvvibm.moltora.com](https://qakuuuvvibm.moltora.com/)** in your browser
+1. Open **[Install](https://zlblaydojsn.korvanta.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
